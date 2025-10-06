@@ -1,0 +1,14 @@
+C:\Users\Kurikoko\source\repos\Condicionales - Herrera\Condicionales - Herrera\bin\Debug\net8.0\Condicionales - Herrera.exe
+C:\Users\Kurikoko\source\repos\Condicionales - Herrera\Condicionales - Herrera\bin\Debug\net8.0\Condicionales - Herrera.deps.json
+C:\Users\Kurikoko\source\repos\Condicionales - Herrera\Condicionales - Herrera\bin\Debug\net8.0\Condicionales - Herrera.runtimeconfig.json
+C:\Users\Kurikoko\source\repos\Condicionales - Herrera\Condicionales - Herrera\bin\Debug\net8.0\Condicionales - Herrera.dll
+C:\Users\Kurikoko\source\repos\Condicionales - Herrera\Condicionales - Herrera\bin\Debug\net8.0\Condicionales - Herrera.pdb
+C:\Users\Kurikoko\source\repos\Condicionales - Herrera\Condicionales - Herrera\obj\Debug\net8.0\Condicionales - Herrera.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kurikoko\source\repos\Condicionales - Herrera\Condicionales - Herrera\obj\Debug\net8.0\Condicionales - Herrera.AssemblyInfoInputs.cache
+C:\Users\Kurikoko\source\repos\Condicionales - Herrera\Condicionales - Herrera\obj\Debug\net8.0\Condicionales - Herrera.AssemblyInfo.cs
+C:\Users\Kurikoko\source\repos\Condicionales - Herrera\Condicionales - Herrera\obj\Debug\net8.0\Condicionales - Herrera.csproj.CoreCompileInputs.cache
+C:\Users\Kurikoko\source\repos\Condicionales - Herrera\Condicionales - Herrera\obj\Debug\net8.0\Condicionales - Herrera.dll
+C:\Users\Kurikoko\source\repos\Condicionales - Herrera\Condicionales - Herrera\obj\Debug\net8.0\refint\Condicionales - Herrera.dll
+C:\Users\Kurikoko\source\repos\Condicionales - Herrera\Condicionales - Herrera\obj\Debug\net8.0\Condicionales - Herrera.pdb
+C:\Users\Kurikoko\source\repos\Condicionales - Herrera\Condicionales - Herrera\obj\Debug\net8.0\Condicionales - Herrera.genruntimeconfig.cache
+C:\Users\Kurikoko\source\repos\Condicionales - Herrera\Condicionales - Herrera\obj\Debug\net8.0\ref\Condicionales - Herrera.dll
